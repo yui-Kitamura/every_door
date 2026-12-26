@@ -3,7 +3,7 @@
 // Refer to LICENSE file and https://www.gnu.org/licenses/gpl-3.0.html for details.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-final needMapUpdateProvider = NotifierProvider(NeedMapUpdateProvider.new);
+final needMapUpdateProvider = NotifierProvider<NeedMapUpdateProvider, bool>(NeedMapUpdateProvider.new);
 
 /// Simple provider to notify the POI list that it needs to be updated.
 class NeedMapUpdateProvider extends Notifier<bool> {
